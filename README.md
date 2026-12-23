@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="assets/banner.svg" alt="Anantha Krishna: AI, Full-Stack, Design, Hackathon Builder" />
+<img width="100%" src="assets/banner-game.svg" alt="Anantha Krishna: AI, Full-Stack, Design, Hackathon Builder" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=640&lines=CS+(AI)+Undergrad+%40+Amrita+Coimbatore;1st+Place+%40+NitroStack+x+WeKan+Hackathon;Building+with+Team+ViyonTech;Training+models%2C+shipping+interfaces" alt="Typing intro" />
 
@@ -12,7 +12,9 @@
 
 <img width="100%" src="assets/divider.svg" alt="" />
 
-### `> cat anantha.config.js`
+<img width="100%" src="assets/hud.svg" alt="Player stats and minimap" />
+
+### 💾 Save file
 
 ```js
 const anantha = {
@@ -32,7 +34,10 @@ const anantha = {
 
 <img width="100%" src="assets/divider.svg" alt="" />
 
-### 🏆 Highlight
+### 🏆 Main story
+
+<div align="center"><img width="60%" src="assets/quest.svg" alt="Quest complete: 1st place" /></div>
+
 
 **Reversible Agent Actions** — 1st place, Track 03 (200+ teams), Amrita × NitroStack × WeKan 24h Hackathon with Team ViyonTech. A journaled, LIFO-reversible MCP server with 25 tools across CRM, messaging and billing, a 5-class reversibility taxonomy and a React timeline widget.
 
@@ -40,7 +45,7 @@ const anantha = {
 
 <img width="100%" src="assets/divider.svg" alt="" />
 
-### ⚡ Featured Builds
+### 🗺️ Missions
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -51,7 +56,7 @@ const anantha = {
 | 🎛️ **KRONOS-09** | Tactile synth console in the browser | React, TypeScript, Web Audio |
 
 <details>
-<summary><b>🧪 More from the lab</b></summary>
+<summary><b>🤠 Side quests</b></summary>
 
 - **HEA melting point predictor:** graph neural network aimed at inverse alloy design
 - **HVAC fault diagnosis:** Dynamic Bayesian Network on the PNNL AHU dataset (pgmpy)
@@ -64,7 +69,7 @@ const anantha = {
 </details>
 
 <details>
-<summary><b>🎟️ Hackathon log</b></summary>
+<summary><b>⭐ Heist log (hackathons)</b></summary>
 
 - 🛰️ Bharatiya Antariksh Hackathon (ISRO × Hack2skill): ML on INSAT-3D data
 - 📦 Amazon ML Challenge: entity resolution on AWS
@@ -77,7 +82,7 @@ const anantha = {
 
 <img width="100%" src="assets/divider.svg" alt="" />
 
-### 🛠️ Stack
+### 🎒 Weapon wheel
 
 <div align="center">
 
@@ -87,7 +92,7 @@ const anantha = {
 
 <img width="100%" src="assets/divider.svg" alt="" />
 
-### 🐍 Contributions
+### 🐍 Bonus level
 
 <div align="center">
 
