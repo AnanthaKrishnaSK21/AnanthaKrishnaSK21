@@ -5,7 +5,7 @@
 
 <!-- TYPING INTRO -->
 <a href="https://github.com/AnanthaKrishnaSK21">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=640&lines=CS+(AI)+Undergrad+%40+Amrita+Coimbatore;1st+Place+%40+NitroStack+x+WeKan+Hackathon;Co-building+cool+stuff+with+Team+ViyonTech;Glassmorphic+dark-mode+UI+tinkerer+in+Figma;Exploring+code-switched+NLP+%26+Mixture-of-Experts" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=640&lines=CS+(AI)+Undergrad+%40+Amrita+Coimbatore;1st+Place+%40+NitroStack+x+WeKan+Hackathon;Co-building+cool+stuff+with+Team+ViyonTech;Glassmorphic+dark-mode+UI+tinkerer+in+Figma;Exploring+code-switched+NLP+%26+Mixture-of-Experts" alt="Typing SVG" />
 </a>
 
 <br />
@@ -30,6 +30,8 @@
 
 <br />
 
+<img width="100%" src="assets/divider.svg" alt="" />
+
 ### `> cat anantha.config.js`
 
 ```js
@@ -52,6 +54,8 @@ const anantha = {
 ```
 
 <br />
+
+<img width="100%" src="assets/divider.svg" alt="" />
 
 ### ⚡ Featured Builds & Side Quests
 
@@ -111,6 +115,8 @@ const anantha = {
 
 <br />
 
+<img width="100%" src="assets/divider.svg" alt="" />
+
 ### 🛠️ The Stack
 
 <div align="center">
@@ -146,12 +152,14 @@ const anantha = {
 
 <br />
 
+<img width="100%" src="assets/divider.svg" alt="" />
+
 ### 📊 GitHub Telemetry
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AnanthaKrishnaSK21&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=A78BFA&text_color=CBD5E1&ring_color=7C3AED" alt="Anantha's GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnanthaKrishnaSK21&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=CBD5E1" alt="Top Languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=AnanthaKrishnaSK21&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=A78BFA&text_color=CBD5E1&ring_color=7C3AED" alt="Anantha's GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnanthaKrishnaSK21&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=CBD5E1" alt="Top Languages" />
 
 <br />
 
